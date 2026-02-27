@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
-import { authApi, clearToken, getToken, setToken } from "../api/backendApi";
+import { BASE_URL, clearToken, getToken, setToken } from "../api/backendApi";
 import type { AdminUser } from "../types/auth";
 
 type AuthState =
@@ -10,18 +10,21 @@ type AuthState =
 
 type AuthContextValue = {
   state: AuthState;
-  login: (mobile: string, password: string) => Promise<{ ok: true } | { ok: false; error: string }>;
+  /** Step 1: verify email + password → trigger OTP email. */
+  requestOtp: (email: string, password: string) => Promise<{ ok: true; devMode?: boolean; maskedEmail?: string } | { ok: false; error: string }>;
+  /** Step 2: verify OTP → set JWT + user session. */
+  verifyOtpAndLogin: (email: string, otp: string) => Promise<{ ok: true } | { ok: false; error: string }>;
   logout: () => void;
 };
 
 const AuthContext = createContext<AuthContextValue | null>(null);
-
 const USER_KEY = "ndc_admin_user";
+
+const API_BASE = BASE_URL.replace("/api", "");
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<AuthState>({ status: "loading", user: null });
 
-  // On startup: restore session from localStorage if token still valid
   useEffect(() => {
     const token = getToken();
     const savedUser = localStorage.getItem(USER_KEY);
@@ -29,12 +32,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       try {
         const user = JSON.parse(savedUser) as AdminUser;
         setState({ status: "authenticated", user });
-        // Verify token with backend silently
-        authApi.me().catch(() => {
-          clearToken();
-          localStorage.removeItem(USER_KEY);
-          setState({ status: "anonymous", user: null });
-        });
+        fetch(`${API_BASE}/api/auth/me`, { headers: { Authorization: `Bearer ${token}` } })
+          .then(r => {
+            if (!r.ok) {
+              clearToken();
+              localStorage.removeItem(USER_KEY);
+              setState({ status: "anonymous", user: null });
+            }
+          })
+          .catch(() => {
+            clearToken();
+            localStorage.removeItem(USER_KEY);
+            setState({ status: "anonymous", user: null });
+          });
       } catch {
         setState({ status: "anonymous", user: null });
       }
@@ -43,35 +53,55 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
-  const value = useMemo<AuthContextValue>(() => {
-    return {
-      state,
+  const value = useMemo<AuthContextValue>(() => ({
+    state,
 
-      login: async (mobile, password) => {
-        try {
-          const res = await authApi.login(mobile.trim(), password);
-          setToken(res.token);
-          const user: AdminUser = {
-            id: res.user.id,
-            mobile: res.user.mobile,
-            name: res.user.name,
-            role: res.user.role as AdminUser["role"]
-          };
-          localStorage.setItem(USER_KEY, JSON.stringify(user));
-          setState({ status: "authenticated", user });
-          return { ok: true };
-        } catch (err) {
-          return { ok: false, error: (err as Error).message || "Login failed" };
-        }
-      },
-
-      logout: () => {
-        clearToken();
-        localStorage.removeItem(USER_KEY);
-        setState({ status: "anonymous", user: null });
+    requestOtp: async (email, password) => {
+      try {
+        const res = await fetch(`${API_BASE}/api/auth/request-otp`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: email.trim(), password }),
+        });
+        const data = await res.json();
+        if (!res.ok) return { ok: false, error: data.error || "Failed to send OTP" };
+        return { ok: true, devMode: data.devMode, maskedEmail: data.maskedEmail };
+      } catch {
+        return { ok: false, error: "Cannot connect to server. Please check your connection." };
       }
-    };
-  }, [state]);
+    },
+
+    verifyOtpAndLogin: async (email, otp) => {
+      try {
+        const res = await fetch(`${API_BASE}/api/auth/verify-otp`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: email.trim(), otp: otp.trim() }),
+        });
+        const data = await res.json();
+        if (!res.ok) return { ok: false, error: data.error || "Invalid OTP" };
+
+        setToken(data.token);
+        const user: AdminUser = {
+          id: data.user.id,
+          mobile: data.user.email,   // reuse mobile field for email
+          name: data.user.name,
+          role: data.user.role as AdminUser["role"],
+        };
+        localStorage.setItem(USER_KEY, JSON.stringify(user));
+        setState({ status: "authenticated", user });
+        return { ok: true };
+      } catch {
+        return { ok: false, error: "Cannot connect to server. Please check your connection." };
+      }
+    },
+
+    logout: () => {
+      clearToken();
+      localStorage.removeItem(USER_KEY);
+      setState({ status: "anonymous", user: null });
+    },
+  }), [state]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

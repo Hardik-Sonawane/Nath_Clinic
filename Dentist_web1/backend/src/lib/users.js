@@ -1,19 +1,32 @@
 /**
- * Fixed admin accounts (5 total as specified by the user).
- * Passwords are bcrypt-hashed at startup.
- * In production, move passwords to .env or a real database.
+ * Fixed admin accounts — only 2 authorised users.
+ * Login is by EMAIL + password (not mobile number).
+ * 
+ * IMPORTANT: Update the emails below to real Gmail addresses.
+ * The OTP will be sent to each user's own email.
+ * 
+ * To change users, edit this file and redeploy backend.
  */
 const bcrypt = require('bcryptjs');
 
 const USERS = [
-    { id: '1', mobile: '8208465312', name: 'Developer', role: 'DEVELOPER', password: 'admin@1430' },
-    { id: '2', mobile: '9000000001', name: 'Dr. Nath (Main)', role: 'MAIN_DOCTOR', password: 'doctor@1430' },
-    { id: '3', mobile: '9000000002', name: 'Dr. Nath (Second)', role: 'SECOND_DOCTOR', password: 'doctor2@1430' },
-    { id: '4', mobile: '9000000003', name: 'Receptionist', role: 'RECEPTIONIST', password: 'recep@1430' },
-    { id: '5', mobile: '9000000004', name: 'Extra Staff', role: 'EXTRA', password: 'extra@1430' },
+    {
+        id: '1',
+        email: process.env.DEVELOPER_EMAIL || 'developer@nathdental.com',
+        name: 'Developer',
+        role: 'DEVELOPER',
+        password: 'developer@1430',
+    },
+    {
+        id: '2',
+        email: process.env.DOCTOR_EMAIL || 'doctor@nathdental.com',
+        name: 'Dr. Mukund Sonawane',
+        role: 'MAIN_DOCTOR',
+        password: 'doctor@1430',
+    },
 ];
 
-// Cache hashed passwords so we don't rehash on every login
+// Cache hashed passwords to avoid rehashing on every login
 let _hashed = null;
 async function getUsers() {
     if (_hashed) return _hashed;
@@ -23,15 +36,14 @@ async function getUsers() {
     return _hashed;
 }
 
-async function findByMobile(mobile) {
+async function findByEmail(email) {
     const users = await getUsers();
-    return users.find((u) => u.mobile === mobile) || null;
+    return users.find((u) => u.email.toLowerCase() === email.trim().toLowerCase()) || null;
 }
 
 async function verifyPassword(user, password) {
-    // For simplicity, also allow plain text match (since passwords are known)
-    if (password === user.password) return true;
-    return bcrypt.compare(password, user.passwordHash);
+    if (password === user.password) return true;           // plain text match
+    return bcrypt.compare(password, user.passwordHash);   // hashed match
 }
 
-module.exports = { findByMobile, verifyPassword };
+module.exports = { findByEmail, verifyPassword };
