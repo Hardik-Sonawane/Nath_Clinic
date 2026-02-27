@@ -1,0 +1,507 @@
+{
+  "gallery": [
+    {
+      "id": "gallery_1",
+      "title": "Clinic Poster",
+      "imageUrl": "/assets/gallery/poster.jpeg",
+      "altText": "Nath Dental Care – Clinic Poster",
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "gallery_2",
+      "title": "Clinic View 1",
+      "imageUrl": "/assets/gallery/WhatsApp Image 2026-02-19 at 11.00.40 PM (1).jpeg",
+      "altText": "Nath Dental Care – Clinic View 1",
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "gallery_3",
+      "title": "Clinic View 2",
+      "imageUrl": "/assets/gallery/WhatsApp Image 2026-02-19 at 11.00.40 PM (2).jpeg",
+      "altText": "Nath Dental Care – Clinic View 2",
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "gallery_4",
+      "title": "Clinic View 3",
+      "imageUrl": "/assets/gallery/WhatsApp Image 2026-02-19 at 11.00.40 PM.jpeg",
+      "altText": "Nath Dental Care – Clinic View 3",
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "gallery_5",
+      "title": "Clinic View 4",
+      "imageUrl": "/assets/gallery/WhatsApp Image 2026-02-19 at 11.00.41 PM (1).jpeg",
+      "altText": "Nath Dental Care – Clinic View 4",
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "gallery_6",
+      "title": "Clinic View 5",
+      "imageUrl": "/assets/gallery/WhatsApp Image 2026-02-19 at 11.00.41 PM (2).jpeg",
+      "altText": "Nath Dental Care – Clinic View 5",
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "gallery_7",
+      "title": "Clinic View 6",
+      "imageUrl": "/assets/gallery/WhatsApp Image 2026-02-19 at 11.00.41 PM.jpeg",
+      "altText": "Nath Dental Care – Clinic View 6",
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    }
+  ],
+  "galleryStats": [
+    {
+      "id": "stat_1",
+      "icon": "👥",
+      "value": "14,000+",
+      "label": "Patients Served",
+      "desc": "Across Nath Dental Care",
+      "order": 0
+    },
+    {
+      "id": "stat_2",
+      "icon": "😁",
+      "value": "98%",
+      "label": "Success Rate",
+      "desc": "Across all procedures",
+      "order": 1
+    },
+    {
+      "id": "stat_3",
+      "icon": "🏆",
+      "value": "5+",
+      "label": "Years of Experience",
+      "desc": "Caring for Shevgaon smiles",
+      "order": 2
+    },
+    {
+      "id": "stat_4",
+      "icon": "⭐",
+      "value": "4.8/5",
+      "label": "Average Rating",
+      "desc": "Based on patient feedback",
+      "order": 3
+    }
+  ],
+  "results": [
+    {
+      "id": "result_1",
+      "title": "Result 1",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.34 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_2",
+      "title": "Result 2",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.35 PM (1).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_3",
+      "title": "Result 3",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.35 PM (2).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_4",
+      "title": "Result 4",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.35 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_5",
+      "title": "Result 5",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.36 PM (1).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_6",
+      "title": "Result 6",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.36 PM (2).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_7",
+      "title": "Result 7",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.36 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_8",
+      "title": "Result 8",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.37 PM (1).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_9",
+      "title": "Result 9",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.37 PM (2).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_10",
+      "title": "Result 10",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.37 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_11",
+      "title": "Result 11",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.38 PM (1).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_12",
+      "title": "Result 12",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.38 PM (2).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_13",
+      "title": "Result 13",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.38 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_14",
+      "title": "Result 14",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.39 PM (1).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_15",
+      "title": "Result 15",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.39 PM (2).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_16",
+      "title": "Result 16",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.39 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_17",
+      "title": "Result 17",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.40 PM (1).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_18",
+      "title": "Result 18",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.40 PM (2).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_19",
+      "title": "Result 19",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.40 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_20",
+      "title": "Result 20",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.41 PM (1).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_21",
+      "title": "Result 21",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.41 PM (2).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_22",
+      "title": "Result 22",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.41 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_23",
+      "title": "Result 23",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.42 PM (1).jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    },
+    {
+      "id": "result_24",
+      "title": "Result 24",
+      "desc": "",
+      "afterImageUrl": "/assets/results/WhatsApp Image 2026-02-19 at 9.49.42 PM.jpeg",
+      "beforeImageUrl": "",
+      "createdAtISO": "2026-02-26T18:55:31.463Z",
+      "updatedAtISO": "2026-02-26T18:55:31.463Z"
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer_1",
+      "badge": "30% OFF",
+      "title": "First Visit Special",
+      "desc": "New patients get 30% off on their first consultation and cleaning session. Valid for this month only!",
+      "active": true,
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "offer_2",
+      "badge": "OFFER",
+      "title": "Family Package",
+      "desc": "Book appointments for 3 or more family members and save up to 25% on total treatment costs.",
+      "active": true,
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    }
+  ],
+  "contact": {
+    "clinicName": "Nath Dental Care",
+    "address": "Paithan Road, Shevgaon",
+    "phonePrimary": "9000000000",
+    "phoneSecondary": "",
+    "email": "",
+    "googleMapsUrl": "",
+    "openingHours": "Mon – Sat: 9 AM – 7 PM",
+    "updatedAtISO": "2026-02-26T18:35:37.069Z"
+  },
+  "faq": [
+    {
+      "id": "faq_1",
+      "question": "How do I book an appointment?",
+      "answer": "You can book an appointment online through our website's 'Book Appointment' section or call us directly.",
+      "order": 0,
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "faq_2",
+      "question": "Do you accept walk-ins?",
+      "answer": "Yes, we accept walk-ins, but pre-booked appointments are given priority to minimise waiting time.",
+      "order": 1,
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    },
+    {
+      "id": "faq_3",
+      "question": "Is teeth whitening safe?",
+      "answer": "Absolutely. Our professional teeth-whitening procedures are completely safe and supervised by our expert dentists.",
+      "order": 2,
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "service_1",
+      "title": "Teeth Cleaning",
+      "desc": "Professional scaling and polishing to remove plaque, tartar, and surface stains for a healthy, fresh mouth.",
+      "createdAtISO": "2026-02-27T00:00:00.000Z",
+      "updatedAtISO": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "id": "service_2",
+      "title": "Teeth Whitening",
+      "desc": "Advanced whitening treatments to brighten your smile by up to 8 shades in a single visit.",
+      "createdAtISO": "2026-02-27T00:00:00.000Z",
+      "updatedAtISO": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "id": "service_3",
+      "title": "Dental Implants",
+      "desc": "Permanent, natural-looking tooth replacement using titanium implants for a lifetime of confident smiles.",
+      "createdAtISO": "2026-02-27T00:00:00.000Z",
+      "updatedAtISO": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "id": "service_4",
+      "title": "Orthodontics & Braces",
+      "desc": "Align your teeth beautifully with traditional braces or modern clear aligners tailored to your lifestyle.",
+      "createdAtISO": "2026-02-27T00:00:00.000Z",
+      "updatedAtISO": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "id": "service_5",
+      "title": "Root Canal Therapy",
+      "desc": "Pain-free root canal treatments using modern techniques to save your natural tooth and relieve discomfort.",
+      "createdAtISO": "2026-02-27T00:00:00.000Z",
+      "updatedAtISO": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "id": "service_6",
+      "title": "Cosmetic Dentistry",
+      "desc": "Transform your smile with veneers, bonding, and smile makeovers designed to boost your confidence.",
+      "createdAtISO": "2026-02-27T00:00:00.000Z",
+      "updatedAtISO": "2026-02-27T00:00:00.000Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "0084028c-2a6e-4323-9e35-32e60f8d9211",
+      "patientName": "Sonawane Hardik Bhagwan",
+      "mobileNumber": "8208465312",
+      "email": "hardiksonawane.341@gmail.com",
+      "dateISO": "2026-03-05",
+      "time": "11:00 AM",
+      "service": "Teeth Whitening",
+      "status": "PENDING",
+      "notes": "",
+      "createdAtISO": "2026-02-26T19:18:22.237Z",
+      "updatedAtISO": "2026-02-26T19:18:48.323Z"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doctor_1",
+      "name": "Dr. Mukund Sonawane",
+      "role": "Chief Dentist & Dental Surgeon",
+      "initials": "MS",
+      "photoUrl": "",
+      "order": 0,
+      "createdAtISO": "2026-02-26T18:35:37.069Z",
+      "updatedAtISO": "2026-02-26T18:35:37.069Z"
+    }
+  ],
+  "bookingFormConfig": {
+    "services": [
+      "Teeth Cleaning",
+      "Teeth Whitening",
+      "Dental Implants",
+      "Orthodontics",
+      "Root Canal",
+      "Cosmetic Dentistry"
+    ],
+    "timeSlots": [
+      "9:00 AM",
+      "10:00 AM",
+      "11:00 AM",
+      "12:00 PM",
+      "2:00 PM",
+      "3:00 PM",
+      "4:00 PM",
+      "5:00 PM"
+    ],
+    "unavailableSlots": [],
+    "updatedAtISO": "2026-02-26T18:35:37.069Z"
+  },
+  "testimonials": [
+    {
+      "id": "test_1",
+      "name": "प्रिया पाटील",
+      "role": "Software Engineer",
+      "initials": "PP",
+      "rating": 5,
+      "text": "Nath Dental Care completely transformed my smile! The team was incredibly professional and kind. My whitening results exceeded all expectations — I am now confident to smile in every photo!",
+      "approved": true,
+      "createdAtISO": "2026-02-27T04:59:13.150Z",
+      "updatedAtISO": "2026-02-27T04:59:13.150Z"
+    },
+    {
+      "id": "test_2",
+      "name": "राहुल सोनवणे",
+      "role": "Business Owner",
+      "initials": "RS",
+      "rating": 5,
+      "text": "After years of avoiding the dentist, Nath Dental Care made me feel completely at ease. My dental implant looks and feels just like a real tooth. World-class treatment!",
+      "approved": true,
+      "createdAtISO": "2026-02-27T04:59:13.150Z",
+      "updatedAtISO": "2026-02-27T04:59:13.150Z"
+    },
+    {
+      "id": "test_3",
+      "name": "सुनीता जाधव",
+      "role": "Teacher",
+      "initials": "SJ",
+      "rating": 5,
+      "text": "The entire experience from booking to treatment was seamless. Dr. Mukund explained everything clearly and the orthodontic results are simply amazing. Highly recommend!",
+      "approved": true,
+      "createdAtISO": "2026-02-27T04:59:13.150Z",
+      "updatedAtISO": "2026-02-27T04:59:13.150Z"
+    },
+    {
+      "id": "test_4",
+      "name": "मुकेश देशमुख",
+      "role": "Doctor",
+      "initials": "MD",
+      "rating": 5,
+      "text": "As a medical professional myself, I appreciate the attention to hygiene, precision, and care at Nath Dental Care. The best dental clinic in the area without question.",
+      "approved": true,
+      "createdAtISO": "2026-02-27T04:59:13.150Z",
+      "updatedAtISO": "2026-02-27T04:59:13.150Z"
+    }
+  ]
+}

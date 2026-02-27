@@ -1,0 +1,429 @@
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background: var(--gradient-main);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.blob1,
+.blob2,
+.blob3 {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 0.15;
+}
+
+.blob1 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, #00B4D8, transparent);
+    top: -150px;
+    right: -100px;
+    animation: float1 8s ease-in-out infinite;
+}
+
+.blob2 {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, #90E0EF, transparent);
+    bottom: 100px;
+    left: -80px;
+    animation: float2 10s ease-in-out infinite;
+}
+
+.blob3 {
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, #CAF0F8, transparent);
+    top: 50%;
+    left: 40%;
+    animation: float1 7s ease-in-out infinite reverse;
+}
+
+@keyframes float1 {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(30px, -30px) scale(1.1);
+    }
+}
+
+@keyframes float2 {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(-20px, 20px) scale(1.05);
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 140px 24px 80px;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    flex: 1;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 999px;
+    margin-bottom: 24px;
+    backdrop-filter: blur(8px);
+}
+
+.badgeStar {
+    color: var(--warning);
+}
+
+.headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 5vw, 4rem);
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.highlight {
+    background: linear-gradient(90deg, #CAF0F8, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtext {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.75;
+    max-width: 520px;
+    margin-bottom: 40px;
+}
+
+.ctas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 56px;
+}
+
+.ctaPrimary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    color: var(--primary-dark);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 16px 32px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s;
+}
+
+.ctaPrimary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+.ctaSecondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 15px 30px;
+    border-radius: 999px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.ctaSecondary:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.8);
+    transform: translateY(-2px);
+}
+
+.stats {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.statIcon {
+    color: var(--accent-light);
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+}
+
+.statValue {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1;
+}
+
+.statLabel {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+}
+
+/* Visual side */
+.visual {
+    flex-shrink: 0;
+    position: relative;
+    width: 420px;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(8px);
+    position: relative;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    box-shadow: 
+        0 0 40px rgba(255, 255, 255, 0.2),
+        0 0 80px rgba(0, 180, 216, 0.3),
+        inset 0 0 40px rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.circle:hover {
+    transform: scale(1.05) rotateY(5deg);
+    box-shadow: 
+        0 0 60px rgba(255, 255, 255, 0.3),
+        0 0 120px rgba(0, 180, 216, 0.5),
+        inset 0 0 60px rgba(255, 255, 255, 0.15);
+}
+
+.innerCircle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.bigTooth {
+    font-size: 5rem;
+    color: white;
+    opacity: 0.95;
+    filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.5)) drop-shadow(0 0 40px rgba(0, 180, 216, 0.4));
+    transform-style: preserve-3d;
+    transition: all 0.3s ease;
+}
+
+.circle:hover .bigTooth {
+    filter: drop-shadow(0 0 30px rgba(255, 255, 255, 0.7)) drop-shadow(0 0 60px rgba(0, 180, 216, 0.6));
+}
+
+.circleText {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.95);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-shadow: 
+        0 0 10px rgba(255, 255, 255, 0.5),
+        0 0 20px rgba(0, 180, 216, 0.4);
+    transform-style: preserve-3d;
+    transition: all 0.3s ease;
+}
+
+.circle:hover .circleText {
+    text-shadow: 
+        0 0 15px rgba(255, 255, 255, 0.7),
+        0 0 30px rgba(0, 180, 216, 0.6);
+}
+
+.glow {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0, 180, 216, 0.3), transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: pulseGlow 3s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.glow2 {
+    position: absolute;
+    width: 120%;
+    height: 120%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.2), transparent 60%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: pulseGlow2 4s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes pulseGlow {
+    0%, 100% {
+        opacity: 0.5;
+        transform: translate(-50%, -50%) scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+}
+
+@keyframes pulseGlow2 {
+    0%, 100% {
+        opacity: 0.3;
+        transform: translate(-50%, -50%) scale(0.9);
+    }
+    50% {
+        opacity: 0.6;
+        transform: translate(-50%, -50%) scale(1.05);
+    }
+}
+
+.floatCard {
+    position: absolute;
+    background: white;
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+    min-width: 180px;
+}
+
+.card1 {
+    top: 20px;
+    right: -30px;
+}
+
+.card2 {
+    bottom: 30px;
+    left: -20px;
+}
+
+.cardIcon {
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+
+.cardTitle {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-dark);
+    white-space: nowrap;
+}
+
+.cardSub {
+    font-size: 11px;
+    color: var(--text-light);
+    margin-top: 2px;
+}
+
+.wave {
+    position: relative;
+    line-height: 0;
+    margin-top: auto;
+}
+
+.wave svg {
+    width: 100%;
+    height: 80px;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        padding-top: 120px;
+        text-align: center;
+    }
+
+    .ctas {
+        justify-content: center;
+    }
+
+    .stats {
+        justify-content: center;
+    }
+
+    .subtext {
+        margin: 0 auto 40px;
+    }
+
+    .badge {
+        margin: 0 auto 24px;
+    }
+
+    .visual {
+        width: 280px;
+        height: 280px;
+    }
+
+    .circle {
+        width: 220px;
+        height: 220px;
+    }
+
+    .bigTooth {
+        font-size: 3.5rem;
+    }
+
+    .circleText {
+        font-size: 1rem;
+    }
+}

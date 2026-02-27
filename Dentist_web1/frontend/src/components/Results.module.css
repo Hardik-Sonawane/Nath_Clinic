@@ -1,0 +1,142 @@
+.results {}
+
+.header {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.item {
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    cursor: pointer;
+    aspect-ratio: 1;
+    min-height: 280px;
+}
+
+.medium {
+    grid-column: span 1;
+}
+
+.imageWrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.item:hover .imageWrapper {
+    transform: scale(1.02);
+}
+
+.image {
+    transition: transform 0.3s ease;
+    object-fit: cover;
+}
+
+.item:hover .image {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .item {
+        min-height: 200px;
+    }
+}
+
+.viewMoreContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.viewMoreBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 32px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-sm);
+}
+
+.viewMoreBtn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.viewMoreBtn:active {
+    transform: translateY(0);
+}
+
+.viewAllText {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--primary);
+    padding: 14px 32px;
+}
+
+.viewLessBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 32px;
+    background: var(--white);
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    border-radius: var(--radius-md);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-sm);
+}
+
+.viewLessBtn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.viewLessBtn:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .item {
+        min-height: 250px;
+    }
+    
+    .viewMoreBtn,
+    .viewLessBtn {
+        padding: 12px 24px;
+        font-size: 14px;
+    }
+}

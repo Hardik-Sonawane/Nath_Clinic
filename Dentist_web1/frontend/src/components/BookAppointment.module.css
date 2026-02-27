@@ -1,0 +1,342 @@
+.section {
+    background: var(--off-white);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 72px;
+    align-items: flex-start;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.desc {
+    color: var(--text-mid);
+    font-size: 1rem;
+    line-height: 1.75;
+    margin: 20px 0 32px;
+}
+
+.highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.highlight {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-mid);
+}
+
+.highlight svg {
+    color: var(--accent);
+    font-size: 1rem;
+}
+
+.legend {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 13px;
+    color: var(--text-light);
+    flex-wrap: wrap;
+}
+
+.legendAvailable,
+.legendUnavail,
+.legendSelected {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    margin-right: 4px;
+}
+
+.legendAvailable {
+    background: var(--white);
+    border: 2px solid var(--border);
+}
+
+.legendUnavail {
+    background: #f0f0f0;
+    border: 2px solid #ddd;
+}
+
+.legendSelected {
+    background: var(--gradient-main);
+    border: 2px solid var(--primary);
+}
+
+.formWrap {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-mid);
+}
+
+.field label svg {
+    color: var(--accent);
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: var(--text-dark);
+    background: var(--off-white);
+    transition: border-color 0.2s;
+    outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+    border-color: var(--accent);
+    background: var(--white);
+}
+
+.slotsWrap {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.slotsLabel {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-mid);
+}
+
+.slotsLabel svg {
+    color: var(--accent);
+}
+
+.slots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.slot {
+    padding: 10px 8px;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border);
+    background: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-mid);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.slot:hover:not(.slotUnavail) {
+    border-color: var(--accent);
+    color: var(--primary);
+}
+
+.slotUnavail {
+    background: #f5f5f5;
+    color: #bbb;
+    cursor: not-allowed;
+    border-color: #eee;
+    text-decoration: line-through;
+}
+
+.slotSelected {
+    background: var(--gradient-main);
+    color: white !important;
+    border-color: var(--primary);
+}
+
+.submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--gradient-main);
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 16px 32px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0, 119, 182, 0.35);
+    transition: all 0.3s;
+}
+
+.submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 119, 182, 0.45);
+}
+
+.success {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.successIcon {
+    font-size: 3rem;
+    color: var(--success);
+}
+
+.success h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--text-dark);
+}
+
+.success p {
+    color: var(--text-light);
+    font-size: 15px;
+}
+
+/* ===== Login Gate ===== */
+.loginGate {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 48px 24px 40px;
+    gap: 16px;
+}
+
+.gateIconWrap {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #023E8A, #00B4D8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 32px rgba(0, 119, 182, 0.35);
+    margin-bottom: 4px;
+}
+
+.gateIcon {
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.gateTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    background: linear-gradient(135deg, #023E8A, #00B4D8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+}
+
+.gateSub {
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 300px;
+    margin: 0;
+}
+
+.gateActions {
+    margin-top: 8px;
+}
+
+.gateBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--gradient-main);
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 14px 36px;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(0, 119, 182, 0.38);
+    transition: all 0.3s;
+}
+
+.gateBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 36px rgba(0, 119, 182, 0.5);
+}
+
+.gateNote {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-light);
+    font-size: 12px;
+    font-family: 'Inter', sans-serif;
+    margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+    }
+
+    .slots {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .formWrap {
+        padding: 28px 20px;
+    }
+}

@@ -1,0 +1,67 @@
+# Walkthrough: User Auth & Profile System — Nath Dental Care
+
+## What Was Built
+
+A complete frontend authentication system for the dental clinic website with three key features:
+1. **Animated Login/Sign-Up page** at `/auth`
+2. **User Profile avatar + dropdown** in the Navbar
+3. **Protected Appointment Booking** (login gate for unauthenticated users)
+
+---
+
+## Screenshots
+
+### 1. Sign In Page — Glassmorphism Design
+
+![Auth Sign In Page](file:///C:/Users/sonaw/.gemini/antigravity/brain/5132ad8d-7201-4c42-be51-6e693e756ef3/auth_signin_view_1771584050074.png)
+*Premium animated page with glassmorphism card, gradient background blobs, floating particles, and animated tooth logo.*
+
+### 2. Sign Up Form — All Fields
+
+![Auth Sign Up Filled](file:///C:/Users/sonaw/.gemini/antigravity/brain/5132ad8d-7201-4c42-be51-6e693e756ef3/auth_signup_filled_1771584098420.png)
+*Sign Up tab shows Name, Phone, Email, Password fields with icon-prefixed inputs and show/hide password toggle.*
+
+### 3. Account Created — Success State
+
+![Account Created Success](file:///C:/Users/sonaw/.gemini/antigravity/brain/5132ad8d-7201-4c42-be51-6e693e756ef3/final_signup_success_verified_1771584768445.png)
+*Animated green checkmark with "Account Created! 🎉" appears, then auto-redirects to homepage in 1.5 seconds.*
+
+### 4. Homepage + User Avatar + Profile Dropdown ✅
+
+![Profile Dropdown Open](file:///C:/Users/sonaw/.gemini/antigravity/brain/5132ad8d-7201-4c42-be51-6e693e756ef3/profile_dropdown_final_1771585360595.png)
+*After login: "TP" avatar circle appears in navbar top-right. Clicking it opens the profile dropdown showing name, email, stats (Appointments, Role, Member Since), and menu items (My Profile, Dashboard, Book Appointment, My Records, Sign Out).*
+
+---
+
+## Full Demo Recording
+
+![Auth Flow Recording](file:///C:/Users/sonaw/.gemini/antigravity/brain/5132ad8d-7201-4c42-be51-6e693e756ef3/navbar_profile_gate_1771584962472.webp)
+
+---
+
+## Files Created / Modified
+
+| File | Action |
+|---|---|
+| [src/context/AuthContext.tsx](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/context/AuthContext.tsx) | **NEW** — React Context + localStorage auth state |
+| [src/app/auth/page.tsx](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/app/auth/page.tsx) | **NEW** — Animated Sign In / Sign Up page |
+| [src/app/auth/auth.module.css](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/app/auth/auth.module.css) | **NEW** — Premium auth page CSS |
+| [src/components/UserProfile.tsx](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/components/UserProfile.tsx) | **NEW** — Avatar + profile dropdown component |
+| [src/components/UserProfile.module.css](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/components/UserProfile.module.css) | **NEW** — Profile dropdown CSS |
+| [src/components/Navbar.tsx](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/components/Navbar.tsx) | **MODIFIED** — Shows Login btn (out) or Avatar (in) |
+| [src/components/Navbar.module.css](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/components/Navbar.module.css) | **MODIFIED** — Login btn + mobile user section styles |
+| [src/components/BookAppointment.tsx](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/components/BookAppointment.tsx) | **MODIFIED** — Login gate + auto-fill from profile |
+| [src/components/BookAppointment.module.css](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/components/BookAppointment.module.css) | **MODIFIED** — Login gate styles |
+| [src/app/layout.tsx](file:///f:/Aatu_jhatu_devop/web_01/Dentist_web1/src/app/layout.tsx) | **MODIFIED** — Wrapped in `<AuthProvider>` |
+
+## What Was Verified ✅
+
+- [x] Sign Up page loads at `/auth` — beautiful glassmorphism design
+- [x] Sign In / Sign Up tab toggle with slide animation
+- [x] Sign Up creates account, shows green success state, redirects to `/`
+- [x] **"TP" avatar circle** appears in navbar top-right after login
+- [x] **Profile dropdown** opens on avatar click — shows name, email, stats, menu
+- [x] Session persists across page navigations (localStorage)
+- [x] **Login gate** shows on Book Appointment when logged out
+- [x] Booking form shown when user is logged in
+- [x] "Back to Home" button on auth page
