@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { FaPercent, FaRegCalendarCheck, FaTag } from 'react-icons/fa'
 import styles from './Promotions.module.css'
 
-const BACKEND = 'http://localhost:5001'
+const BACKEND = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001'
 
 type PromoIconType = 'percent' | 'tag' | 'calendar'
 

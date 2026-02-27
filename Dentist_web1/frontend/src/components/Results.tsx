@@ -41,7 +41,8 @@ const LOAD_MORE_COUNT = 6
 /** Fetch result images from the backend API */
 async function fetchAdminResults(): Promise<GalleryItem[] | null> {
     try {
-        const res = await fetch('http://localhost:5001/api/results', { cache: 'no-store' })
+        const BACKEND = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001'
+        const res = await fetch(`${BACKEND}/api/results`, { cache: 'no-store' })
         if (!res.ok) return null
         const data = await res.json()
         if (!data?.length) return null

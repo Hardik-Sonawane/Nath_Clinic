@@ -30,9 +30,10 @@ function CounterIcon({ type, emoji }: { type: IconType; emoji?: string }) {
 
 async function fetchAdminAbout(): Promise<{ counters?: Counter[]; team?: TeamMember[] } | null> {
     try {
+        const BACKEND = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001'
         const [statsRes, doctorsRes] = await Promise.all([
-            fetch('http://localhost:5001/api/stats', { cache: 'no-store' }),
-            fetch('http://localhost:5001/api/doctors', { cache: 'no-store' })
+            fetch(`${BACKEND}/api/stats`, { cache: 'no-store' }),
+            fetch(`${BACKEND}/api/doctors`, { cache: 'no-store' })
         ])
         const result: { counters?: Counter[]; team?: TeamMember[] } = {}
         if (statsRes.ok) {

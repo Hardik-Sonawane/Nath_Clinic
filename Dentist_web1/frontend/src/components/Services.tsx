@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { FaBone, FaMedkit, FaPaintBrush, FaSmile, FaStethoscope, FaTooth } from 'react-icons/fa'
 import styles from './Services.module.css'
 
-const BACKEND = 'http://localhost:5001'
+const BACKEND = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001'
 
 type ServiceIconType = 'tooth' | 'smile' | 'bone' | 'stethoscope' | 'medkit' | 'paint'
 

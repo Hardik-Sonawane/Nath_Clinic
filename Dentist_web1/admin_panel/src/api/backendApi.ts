@@ -4,7 +4,7 @@
  * JWT token is stored in localStorage and sent with every request.
  */
 
-export const BASE_URL = "http://localhost:5001/api";
+export const BASE_URL = (import.meta.env.VITE_API_URL ?? "http://localhost:5001") + "/api";
 
 // ── Token management ─────────────────────────────────────────────────────────
 const TOKEN_KEY = "ndc_admin_token";

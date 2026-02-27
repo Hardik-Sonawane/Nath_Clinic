@@ -39,7 +39,8 @@ function StatIcon({ type }: { type: StatIconType }) {
 /** Fetch gallery images from the backend API */
 async function fetchAdminGallery(): Promise<{ src: string; alt: string }[] | null> {
     try {
-        const res = await fetch('http://localhost:5001/api/gallery', { cache: 'no-store' })
+        const BACKEND = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001'
+        const res = await fetch(`${BACKEND}/api/gallery`, { cache: 'no-store' })
         if (!res.ok) return null
         const data = await res.json()
         if (!data?.length) return null

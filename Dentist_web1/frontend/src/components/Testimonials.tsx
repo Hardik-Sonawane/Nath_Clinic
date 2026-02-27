@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { FaChevronLeft, FaChevronRight, FaQuoteLeft, FaStar } from 'react-icons/fa'
 import styles from './Testimonials.module.css'
 
-const BACKEND = 'http://localhost:5001'
+const BACKEND = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001'
 
 type Review = {
     id?: string

@@ -21,14 +21,28 @@ const PORT = process.env.PORT || 5001;
 
 // ── Middleware ────────────────────────────────────────────────────────────────
 app.use(cors({
-    origin: [
-        'http://localhost:3000',   // Next.js frontend
-        'http://localhost:5173',   // Vite admin panel (default port)
-        'http://localhost:5174',   // Vite admin panel (alternate port)
-        'http://localhost:5175',   // Vite fallback
-        process.env.FRONTEND_URL,  // Production frontend URL
-        process.env.ADMIN_URL,     // Production admin URL
-    ].filter(Boolean),
+    origin: function (origin, callback) {
+        // Allow requests with no origin (mobile apps, curl, Postman)
+        if (!origin) return callback(null, true);
+
+        const allowed = [
+            'http://localhost:3000',
+            'http://localhost:5173',
+            'http://localhost:5174',
+            'http://localhost:5175',
+            process.env.FRONTEND_URL,   // your custom domain once purchased
+            process.env.ADMIN_URL,      // admin panel URL
+        ].filter(Boolean);
+
+        // Allow any *.vercel.app subdomain (Vercel preview + production URLs)
+        const isVercel = /^https:\/\/[\w-]+\.vercel\.app$/.test(origin);
+
+        if (allowed.includes(origin) || isVercel) {
+            callback(null, true);
+        } else {
+            callback(new Error(`CORS: origin ${origin} not allowed`));
+        }
+    },
     credentials: true
 }));
 app.use(express.json({ limit: '50mb' }));  // 50MB to handle base64 image uploads
